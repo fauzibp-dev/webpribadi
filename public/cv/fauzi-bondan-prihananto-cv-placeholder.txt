@@ -1,0 +1,4 @@
+CV placeholder untuk Fauzi Bondan Prihananto.
+
+Ganti file ini dengan PDF CV asli kamu, lalu update profile.cv_url di admin dashboard.
+Contoh path: /cv/fauzi-bondan-prihananto-cv.pdf
